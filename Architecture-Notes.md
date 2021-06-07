@@ -5,12 +5,12 @@ I like Rails, I like React, but I don't love Webpacker.  Webpacker feels a littl
 ## Database Models
 
 * PitchDeck
-  * name: String
-  * file: ActiveStorage attachment for the originally uploaded pitch deck file (i.e. the PDF)
+  * `name`: String
+  * `file`: ActiveStorage attachment for the originally uploaded pitch deck file (i.e. the PDF)
 
 * PitchDeckPreview
-  * pitch_deck_id: Foreign key to pitch_decks table
-  * images: One PNG image for each page of the PitchDeck file stored as an ActiveStorage attachment
+  * `pitch_deck_id`: Foreign key to pitch_decks table
+  * `images`: One PNG image for each page of the PitchDeck file stored as an ActiveStorage attachment
 
 ## Image Processing
 
